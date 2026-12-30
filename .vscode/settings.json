@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "jdk.java.onSave.organizeImports": false,
+    "java.completion.filteredTypes": [
+        "com.sun.*",
+        "sun.*",
+        "jdk.*"
+    ]
+}

@@ -1,0 +1,7 @@
+data/
+data_backup*/
+Documents/
+build/
+dist/
+bin/
+*.class
